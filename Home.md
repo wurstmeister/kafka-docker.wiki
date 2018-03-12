@@ -9,7 +9,7 @@ However, if this is omitted, the `kafka-start.sh` script will no longer be able 
 
 ### Why do Kafka tools fail when JMX is enabled?
 
-**Problem**: Tools such as `kafka-topics.sh` and `kafka-console-producer.sh` fail when JMX is enabled. This is caused because of the 'JMX_PORT' environment variable. The Kafka helper script `/opt/kafka/bin/kafka-run-class.sh` will try to invoke the required command in a new JVM with JMX bound to the specified port. As the broker JVM that is already running in the container has this port bound, the process fails and exits with error.
+**Problem**: Tools such as `kafka-topics.sh` and `kafka-console-producer.sh` fail when JMX is enabled. This is caused because of the `JMX_PORT` environment variable. The Kafka helper script `/opt/kafka/bin/kafka-run-class.sh` will try to invoke the required command in a new JVM with JMX bound to the specified port. As the broker JVM that is already running in the container has this port bound, the process fails and exits with error.
 
 **Solution**: Although we'd recommend not running operation tools inside of your running brokers, this may sometimes be desirable when performing local development and testing. 
 
@@ -17,4 +17,12 @@ Either prefix your command with `JMX_PORT= <command>` or unset the environment v
 
 ```
 JMX_PORT= ./kafka-console-producer.sh --broker-list localhost:9092 --topic test
+```
+
+### How can I connect to the running container?
+
+Use `docker exec`, i.e
+
+```
+docker exec -it kafkadocker_kafka_1
 ```
