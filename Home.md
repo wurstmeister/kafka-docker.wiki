@@ -30,3 +30,13 @@ Use `docker exec`, i.e
 ```
 docker exec -it kafkadocker_kafka_1
 ```
+
+### On Windows "\\\\var\\\\run\\\\docker.sock" can't be mounted - Is there anything I can do?
+
+It's been reported that [COMPOSE_CONVERT_WINDOWS_PATHS](https://docs.docker.com/compose/reference/envvars/#compose_convert_windows_paths) fixes this issue.
+
+Edit your local .envs file and set that parameter to `true` or `1`
+
+```
+echo "COMPOSE_CONVERT_WINDOWS_PATH=1` >> .env
+```
