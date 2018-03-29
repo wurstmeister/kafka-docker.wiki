@@ -1,5 +1,9 @@
 ## FAQs
 
+### Why can I not connect to the Kafka broker?
+
+This is a very common issue. The majority of the time this is due to configuration - please make sure you understand the Kafka networking requirements. Please refer to the [Connectivity Guide](https://github.com/wurstmeister/kafka-docker/wiki/Connectivity) for a brief overview.
+
 ### Why is ./var/run.docker.sock needed?
 
 It is needed to access the hosts Docker daemon from inside the container, i.e. 'Docker in Docker'. There are several places where this is used, none are required. 
