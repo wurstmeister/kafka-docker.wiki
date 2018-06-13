@@ -38,5 +38,5 @@ It's been reported that [COMPOSE_CONVERT_WINDOWS_PATHS](https://docs.docker.com/
 Edit your local .envs file and set that parameter to `true` or `1`
 
 ```
-echo "COMPOSE_CONVERT_WINDOWS_PATH=1` >> .env
+echo "COMPOSE_CONVERT_WINDOWS_PATH=1" >> .env
 ```
