@@ -70,7 +70,7 @@ docker service ls
 docker service scale kafka_kafka=2
 ```
 
-**NOTE** We can only scale to two instances because there are only two nodes and the docker compose yaml defines hosts are published in `host` mode.
+**NOTE** We can only scale to two instances because there are only two nodes and the docker compose yaml defines ports are published in `host` mode.
 
 Validating connectivity
 -----------------------
