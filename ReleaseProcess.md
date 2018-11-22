@@ -14,7 +14,7 @@ We aim to support every latest `major.minor` version of Kafka, i.e. Even though 
 
 When a supported version of Kafka has a new release, there are several files to update:
 
--       `Dockerfile` - Update the default build args for Kafka / Scala versions.
+-	`Dockerfile` - Update the default build args for Kafka / Scala versions.
 -	`README.md` - Update the supported tags
 -	`CHANGELOG.md` - Add that versions have been updated
 -	`.travis.yml` - Update the versions in the build `matrix` definition to reflect the required `major.minor` version. If this is the most-recent Kafka version, then you should also update `LATEST_VERSION` variable to reflect the `<scala>_<kafka>` version required. This is used to determine what version should be pushed to the `wurstmeister/kafka:latest` tag on Dockerhub.
