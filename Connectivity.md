@@ -54,7 +54,7 @@ Next, let's look at the common use-case - running multiple Kafka brokers.
 
 ```
 # KAFKA_ADVERTISED_HOST_NAME: 192.168.1.2
-# ZOOKEEPER_CONNET: zookeeper:2181
+# ZOOKEEPER_CONNECT: zookeeper:2181
 docker-compose up -d zookeeper
 docker-compose scale kafka=2
 ```
