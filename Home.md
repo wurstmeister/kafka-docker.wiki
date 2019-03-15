@@ -45,7 +45,7 @@ echo "COMPOSE_CONVERT_WINDOWS_PATH=1" >> .env
 
 Please check the canonical Kafka documentation for your specific version of Kafka: [https://kafka.apache.org/documentation/#compaction](https://kafka.apache.org/documentation/#compaction)
 
-In most versions of Kafka, log-compaction can be configured globally and/or per-topic. The default broker-wide config is `log.cleaner.enabled=true` and `log.cleanup.policy=compact` - meaning compaction is enabled by default. Topics can override the broker cleanup policy using: `cleanup.policy=[compact|delete]`.
+In most versions of Kafka, log-compaction can be configured globally and/or per-topic. The default broker-wide config is `log.cleaner.enable=true` and `log.cleanup.policy=compact` - meaning compaction is enabled by default. Topics can override the broker cleanup policy using: `cleanup.policy=[compact|delete]`.
 
 Other relevant broker configurations to consider are:
 
