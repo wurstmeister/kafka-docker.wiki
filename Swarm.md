@@ -75,7 +75,7 @@ docker service scale kafka_kafka=2
 Validating connectivity
 -----------------------
 
-As explained in the [Connectivity Guide](https://github.com/wurstmeister/kafka-docker/wiki/Connectivity) - you will need to be able to talk to the running brokers. If you have followed the instructions above, they will be advertising themselves as `worker:9094` and `manager:9094`. To test connectivity from an application outside the docker network you will need to configure your local DNS or `/etc/hosts/ file to resolve those addresses to where Swarm has bound the published ports, e.g.
+As explained in the [Connectivity Guide](https://github.com/wurstmeister/kafka-docker/wiki/Connectivity) - you will need to be able to talk to the running brokers. If you have followed the instructions above, they will be advertising themselves as `worker:9094` and `manager:9094`. To test connectivity from an application outside the docker network you will need to configure your local DNS or `/etc/hosts` file to resolve those addresses to where Swarm has bound the published ports, e.g.
 
 ```
 # /etc/hosts
